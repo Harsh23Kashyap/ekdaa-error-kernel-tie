@@ -1,0 +1,14 @@
+{
+ "disposition": "non-match reported",
+ "reported": "2026-12-05",
+ "reason": "The clean rerun (validate/rerun_clean.py run, results/rerun, started 2026-12-02 about 09:18 +0530, last output 10:00) stopped after 34 of 42 runs when its session ended; all 34 returned 0. 34 of 34 completed runs differ from the sealed run by more than the 0.1-point tolerance (max 13.15 points, ekdaa-tied-seed104; mean signed difference +0.30). Same seeds and same locked venv, so per-run test accuracy is not reproducible across processes in this setup. The primary verdict could not be recomputed on the rerun because 8 runs are missing (seeds 111 to 113). Per PACKAGE_STANDARD the rerun is not retried until it matches.",
+ "affected_claims": [
+  "primary endpoint: EKDAA tied minus independent test accuracy, -2.12 points, 95% CI [-3.58, -0.67], n = 14 seeds, verdict inconclusive",
+  "per-arm mean test accuracy over 14 seeds: BP 83.75, EKDAA tied 77.77, EKDAA independent 79.89",
+  "secondary: BP minus tied 5.98 [4.46, 7.50]; BP minus independent 3.86 [2.96, 4.76]"
+ ],
+ "findings_must_state": "the clean rerun did not match",
+ "unrun": [
+  "the 8 missing rerun runs (ekdaa-tied-seed111, ekdaa-independent-seed111, all arms of seeds 112 and 113); they would not change the non-match"
+ ]
+}

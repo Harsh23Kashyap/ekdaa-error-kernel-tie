@@ -1,0 +1,57 @@
+Resolved 49 packages in 820ms
+Added cffi v2.1.1
+Added cryptography v51.0.0
+Added google-auth v2.63.1
+Added google-auth-oauthlib v1.5.0
+Updated keras v3.15.1 -> v2.15.0
+Removed markdown-it-py v4.3.0
+Removed mdurl v0.1.2
+Removed namex v0.1.0
+Added oauthlib v4.0.1
+Removed optree v0.20.0
+Added pyasn1 v0.6.5
+Added pyasn1-modules v0.4.2
+Added pycparser v3.12
+Removed pygments v2.21.0
+Added requests-oauthlib v2.0.0
+Removed rich v15.0.0
+Updated tensorboard v2.16.2 -> v2.15.2
+Updated tensorflow v2.16.2 -> v2.15.1
+Added tensorflow-estimator v2.15.0
+Updated wrapt v2.5.2 -> v1.14.2
+Resolved 49 packages in 5ms
+Downloading keras (1.6MiB)
+Downloading tensorboard (5.3MiB)
+Downloading cryptography (3.8MiB)
+Downloading tensorflow (196.2MiB)
+ Downloaded keras
+ Downloaded cryptography
+ Downloaded tensorboard
+ Downloaded tensorflow
+Prepared 11 packages in 22.53s
+Uninstalled 10 packages in 5.07s
+Installed 14 packages in 1.59s
+ + cffi==2.1.1
+ + cryptography==51.0.0
+ + google-auth==2.63.1
+ + google-auth-oauthlib==1.5.0
+ - keras==3.15.1
+ + keras==2.15.0
+ - markdown-it-py==4.3.0
+ - mdurl==0.1.2
+ - namex==0.1.0
+ + oauthlib==4.0.1
+ - optree==0.20.0
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pycparser==3.12
+ - pygments==2.21.0
+ + requests-oauthlib==2.0.0
+ - rich==15.0.0
+ - tensorboard==2.16.2
+ + tensorboard==2.15.2
+ - tensorflow==2.16.2
+ + tensorflow==2.15.1
+ + tensorflow-estimator==2.15.0
+ - wrapt==2.5.2
+ + wrapt==1.14.2

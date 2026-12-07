@@ -1,0 +1,13 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T08:50:24+0530",
+ "files": {
+  "PROTOCOL.md": "328d9a94b92811453368ef10cc5bd8d21c52f989f51ffed276127e8e6ff7894c",
+  "environment/pyproject.toml": "6d7b44de5c00d56febdd92ecbfe338a3eb0241c4ac3e2295a1d674f70bff10c6",
+  "environment/uv.lock": "74f9b860dcbc1ab4c4419a7c409c5676ed1dfc6b0b18e57be7a2dd87d40de097",
+  "scripts/run_extension.py": "b7e584b87d54c96253b22b286162402be977d7db8e7d9f23d2cfd62ec938f0be",
+  "src/analyze.py": "b86e99f9e224526081830b5cf7da72f22b6c955339848a2bcd32d30f84a716ef",
+  "src/fmnist_run.py": "907f48b0e7b665cbc25d923dae330c831f143558809d8d8342c291574f3d583f",
+  "tests/test_pipeline.py": "8a40b99cdcecdc8ad0be3758ad5e49f9ff543e3e14692bd9bb88a7a4053dd20e"
+ }
+}

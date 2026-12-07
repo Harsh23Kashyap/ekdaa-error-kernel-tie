@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["ekdaa-kernels-bench"],
+  "steps": [
+    {"name": "select seed 104", "actions": [{"select": ["#seed-a", "104"]}], "expect": [{"text": ["#result", "Seed 104: tied minus independent -2.21 points"]}]},
+    {"name": "compare with seed 113", "actions": [{"select": ["#seed-b", "113"]}], "expect": [{"text": ["#result", "seed 113: \\+1.65 points"]}, {"count": ["#compare .card", 2]}]},
+    {"name": "open evidence", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": ".claims li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#motion-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"select": ["#seed-a", "102"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

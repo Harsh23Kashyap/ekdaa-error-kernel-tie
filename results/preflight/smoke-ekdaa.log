@@ -1,0 +1,3 @@
+Model validation to be implemented...
+{"epoch": 1, "seconds": 5.0, "eval_acc": 78.69999999999997, "alignment": [0.9915174420472487, 0.0, 0.99999372508148, 0.0, 0.9999999999999883, 0.9633201615546145, 0.9744014903631675]}
+python3 -m prt heavy --   --rule ekdaa --seed 0 --epochs 1 --out   23.27s user 7.33s system 261% cpu 11.704 total

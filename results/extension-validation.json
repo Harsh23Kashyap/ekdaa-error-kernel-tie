@@ -1,0 +1,263 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension-summary.json": "fe8c3724393d7efbe5caee646a63d93ba49acaa6c00503b0841358c4e116c09c",
+  "results/extension/bp-seed100.json": "7831c6d53b01780613c458c117897f94af11739733ec3587ba2c7d56f6ab795c",
+  "results/extension/bp-seed101.json": "d414ca0028ac5243789ded43613181c59989e5f9239b89738a5bc353802dc151",
+  "results/extension/bp-seed102.json": "db936878d630524f2e9982254121bc514b8bcb141e0af6839b999fae5272cc13",
+  "results/extension/bp-seed103.json": "49ec3708a0440f3bc0b2c195df2102dac669aefc7033ec162f229821237629a9",
+  "results/extension/bp-seed104.json": "aed8bfec8524dd189615de8b75aa4acee780c2dfd3586610641b47b570ee87c6",
+  "results/extension/bp-seed105.json": "2cfb105deed5ac4e4f1795986c7ac5724d3f676af792345f5bae17b239600ad9",
+  "results/extension/bp-seed106.json": "a474ec6ee5d0cedee13ffb8150313b0a15f222463ecbf3e35059753f70474a7d",
+  "results/extension/bp-seed107.json": "caa8a2aba9d94275521a081face57c329b1c221bb09ee5fb0ecde74ac44bb5d7",
+  "results/extension/bp-seed108.json": "1af97cd25d266976a6eb047a7ae4b95f47745ea8f2fe0cb0ce8c1b842547d808",
+  "results/extension/bp-seed109.json": "5ecf048334e190b8a25931193dc21adddc4a413c9a295c3df47c11955c9fcd05",
+  "results/extension/bp-seed110.json": "6a73dc4a198d5801e2ac73e2730e97f615c67ac1a5a937828721c5dd7d85bdf0",
+  "results/extension/bp-seed111.json": "953d15c7779212fd6239b309d1586cef4234ffceea25fc53d2e1bc9488394256",
+  "results/extension/bp-seed112.json": "8cd2874f43ee780c36c8061b64c6ee1df20e201a138f60752c15e135521f55e7",
+  "results/extension/bp-seed113.json": "f2d13bd125ec214e31f676b0d01112f93d6b13231a6ef7e8faffb2b435e53d12",
+  "results/extension/ekdaa-independent-seed100.json": "b0065a77e701ba87fa1eebb95b645c8099ae981f6dd90b686eec8cf429b357e2",
+  "results/extension/ekdaa-independent-seed101.json": "18749880c73b0e3f19d99233201a1f1048b221fdfc18ffbbb88bac742f9a70fa",
+  "results/extension/ekdaa-independent-seed102.json": "98a512c19f469e6b68cd4fa2a2d0cc3c86a42e408e170afb085b5e045ea30fe2",
+  "results/extension/ekdaa-independent-seed103.json": "649601611a19097213f3507462c6a4ef1c17e6f72f2cfebc88770b8f84b14c21",
+  "results/extension/ekdaa-independent-seed104.json": "5776c2332109d79b3ab0fef20ea32f1c8097465380753864fc04feac17a80af9",
+  "results/extension/ekdaa-independent-seed105.json": "7161a5781d3c315379fbdd4c77433dc15b3811a0a6b5c61cb25c49b0f61b4866",
+  "results/extension/ekdaa-independent-seed106.json": "288c57faa69a77a600304746061746402755c8cd67b7f72699bbb0259eef2be2",
+  "results/extension/ekdaa-independent-seed107.json": "a1df8d5873dced99e3dc473042730d3f7eab09f29a1e65d0f8d8c33ee0487105",
+  "results/extension/ekdaa-independent-seed108.json": "8b37d2cbc0d813a84f19f9b1b8ca805b340b4a751a6ed4c8b4398570896af6a2",
+  "results/extension/ekdaa-independent-seed109.json": "929cc936b75faf7ea9d47a091c1eb58110a71fff5ad0c9f99d44d8515b409a5d",
+  "results/extension/ekdaa-independent-seed110.json": "cf4c123fd0cf89616a03aed1714fce8b18e21ec480f82c954ca18db260c936da",
+  "results/extension/ekdaa-independent-seed111.json": "b1dad72c549944deefdc4e5dec804ba42c69a554f331e6a588cb77d9a34a221b",
+  "results/extension/ekdaa-independent-seed112.json": "9df333b9f5ab983d91afa20cf9d5a97802224e090b702fd5e94c0aed7bd4e84d",
+  "results/extension/ekdaa-independent-seed113.json": "593b290c8ee11059bc0c77b06e7fc1ee9d407fd1a4049801623200a3f3083595",
+  "results/extension/ekdaa-tied-seed100.json": "2e37bdcf88681ae9f447a277c8dcc539559152fbbf2e250a2a04fd52476f5b69",
+  "results/extension/ekdaa-tied-seed101.json": "4ade601fafff51cde21116ed459976d93235f27b9860882afdee10db2c32d905",
+  "results/extension/ekdaa-tied-seed102.json": "0c147549c2f41ffa35e235e054579aa62360c5c5c6624ea1bb3b58289272e2cf",
+  "results/extension/ekdaa-tied-seed103.json": "7766ac7aba86e5dc126ba5b520b5c827e711525aa18f0437a6e7ed52a22a610d",
+  "results/extension/ekdaa-tied-seed104.json": "622073b913bc4a5f672a88e794a223c2160a605a9586c3c49c5e857686eaf3ba",
+  "results/extension/ekdaa-tied-seed105.json": "ca7aeb95b981b458596f3e47589fa37ac712f2eeb2e2e101b2bf9aa21ca5e7be",
+  "results/extension/ekdaa-tied-seed106.json": "8f725c00f00d86ddb30ac05e6d1dc727470c9736d277ad709f671a07bf82e8c0",
+  "results/extension/ekdaa-tied-seed107.json": "5df25d38f36f0159e453c212c51ee906e087556f55053786ac09e5d0e45d8cb1",
+  "results/extension/ekdaa-tied-seed108.json": "4c464798f99ca3c06b0da51c31a9945f3de36dfc70ad90652fdacd5aa0f9befa",
+  "results/extension/ekdaa-tied-seed109.json": "6f18228c6136858a43a1a4381a01e0a7b83258cc600c6eeb3e835f435b3c4c1e",
+  "results/extension/ekdaa-tied-seed110.json": "3dbf1899979b41a37578c1155828e1b308f91616d09cd0778d2024402584c823",
+  "results/extension/ekdaa-tied-seed111.json": "8255a30208631ccfb68205b913814a566bc2c0ffd4c56ad48670e0ca08587adf",
+  "results/extension/ekdaa-tied-seed112.json": "6fb25acd9e488e79da5ce1df36597abed5df6e0de39f58068cd1c543c30ced9b",
+  "results/extension/ekdaa-tied-seed113.json": "72d9f248817987c2024692b11c73a66a490e2e1139e054f64d17a22c7ed3ecd6"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "test labels sha256 matches FEASIBILITY.md and holds 10,000 labels",
+   "ok": true,
+   "detail": "67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5"
+  },
+  {
+   "name": "membership: exactly 42 runs, 3 arms x seeds 100 to 113",
+   "ok": true,
+   "detail": "42 runs; missing []; extra []"
+  },
+  {
+   "name": "identity: file name matches rule, e_init and seed inside",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "split and budget fields match PROTOCOL.md (test, 10,000 train, 10,000 eval, 5 epochs, lr 5e-4, batch 50)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "eval_correct has 10000 binary entries (one per test label)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "eval_acc equals 100 x mean(eval_correct)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "final history epoch is 5 and matches eval_acc",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "the three arms of each seed have distinct per-image outputs",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summary seed order is 100 to 113",
+   "ok": true,
+   "detail": "[100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113]"
+  },
+  {
+   "name": "summary per-seed accuracies equal recomputed values, in seed order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary: mean, sd, 95% CI and n match recomputation",
+   "ok": true,
+   "detail": "recomputed mean -2.1236, CI [-3.5774, -0.6698]"
+  },
+  {
+   "name": "primary verdict matches PROTOCOL.md rule",
+   "ok": true,
+   "detail": "stored inconclusive, recomputed inconclusive"
+  },
+  {
+   "name": "secondary_bp_minus_tied: mean and CI match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary_bp_minus_independent: mean and CI match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism check: per-seed lower-4 cosine and pass flag match",
+   "ok": true,
+   "detail": "tied 0.938, independent 0.0059"
+  },
+  {
+   "name": "receipts: return code 0, command seed matches, last logged eval_acc matches file, runner sha matches current src",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "runner sha256 is the sealed one in freeze.json",
+   "ok": true,
+   "detail": "907f48b0e7b665cbc25d923dae330c831f143558809d8d8342c291574f3d583f"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two seeds' tied accuracies in the summary",
+   "rejected": true
+  },
+  {
+   "name": "score change: add 0.5 points to one run's eval_acc",
+   "rejected": true
+  },
+  {
+   "name": "score change: shift the stored primary mean by 0.01",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one run",
+   "rejected": true
+  },
+  {
+   "name": "membership change: substitute the independent run for the tied run of one seed",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one test image from a run",
+   "rejected": true
+  },
+  {
+   "name": "label flip: mark one wrong test image correct",
+   "rejected": true
+  },
+  {
+   "name": "label flip: tied run relabelled independent",
+   "rejected": true
+  },
+  {
+   "name": "verdict flip in summary",
+   "rejected": true
+  },
+  {
+   "name": "split change: one run marked dev",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -2.1235714285714278,
+  "primary_ci95": [
+   -3.577365864860103,
+   -0.6697769922827526
+  ],
+  "primary_sd": 2.5179039119652886,
+  "primary_verdict": "inconclusive",
+  "n_seeds": 14,
+  "mean_test_accuracy": {
+   "bp": 83.75071428571428,
+   "ekdaa-tied": 77.77,
+   "ekdaa-independent": 79.89357142857143
+  },
+  "bp_minus_tied": {
+   "mean": 5.980714285714286,
+   "ci95": [
+    4.462915442883967,
+    7.498513128544605
+   ]
+  },
+  "bp_minus_independent": {
+   "mean": 3.857142857142858,
+   "ci95": [
+    2.9577236456209106,
+    4.756562068664806
+   ]
+  },
+  "mechanism_lower4_mean_cosine": {
+   "ekdaa-tied": 0.938222345496927,
+   "ekdaa-independent": 0.005868416550323933
+  },
+  "mechanism_check_passed": true,
+  "correct_counts": {
+   "bp": [
+    8374,
+    8373,
+    8398,
+    8122,
+    8478,
+    8336,
+    8420,
+    8416,
+    8481,
+    8418,
+    8421,
+    8385,
+    8286,
+    8343
+   ],
+   "ekdaa-tied": [
+    7636,
+    7744,
+    7411,
+    7693,
+    7773,
+    8053,
+    7751,
+    7449,
+    7638,
+    7839,
+    8138,
+    7615,
+    8105,
+    8033
+   ],
+   "ekdaa-independent": [
+    8193,
+    7982,
+    7882,
+    7853,
+    7994,
+    8029,
+    7785,
+    7958,
+    8149,
+    7762,
+    8207,
+    8097,
+    8092,
+    7868
+   ]
+  }
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv (environment/uv.lock, TensorFlow 2.15.1), no new environment build; python -B, PYTHONDONTWRITEBYTECODE=1, empty PYTHONPYCACHEPREFIX; new output directory results/rerun",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./validate/rerun_clean.py run",
+  "python3 ./validate/rerun_clean.py compare"
+ ],
+ "runs_compared": 34,
+ "compared": [
+  "<run>.eval_correct -> test accuracy (42 runs)",
+  "primary verdict (tied minus independent, n = 14)"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "history[].seconds"
+ ],
+ "tolerances": {
+  "per_run_test_accuracy_points": 0.1,
+  "primary_verdict": "exact"
+ },
+ "max_abs_diff_points": 13.150000000000006,
+ "run_status": {
+  "expected_runs": 42,
+  "progress_lines": 34,
+  "nonzero_returncodes": [],
+  "missing_runs": [
+   "ekdaa-tied-seed111",
+   "ekdaa-independent-seed111",
+   "bp-seed112",
+   "ekdaa-tied-seed112",
+   "ekdaa-independent-seed112",
+   "bp-seed113",
+   "ekdaa-tied-seed113",
+   "ekdaa-independent-seed113"
+  ],
+  "outside_tolerance": 34
+ },
+ "primary": {
+  "original": {
+   "mean": -2.1235714285714278,
+   "ci95": [
+    -3.577365864860103,
+    -0.6697769922827526
+   ],
+   "verdict": "inconclusive"
+  },
+  "rerun": {
+   "verdict": "not computed: runs missing"
+  }
+ },
+ "per_run": {
+  "bp-seed100": {
+   "original": 83.74,
+   "rerun": 84.28,
+   "abs_diff": 0.5400000000000063
+  },
+  "ekdaa-tied-seed100": {
+   "original": 76.36,
+   "rerun": 80.3,
+   "abs_diff": 3.9399999999999977
+  },
+  "ekdaa-independent-seed100": {
+   "original": 81.93,
+   "rerun": 81.52,
+   "abs_diff": 0.4100000000000108
+  },
+  "bp-seed101": {
+   "original": 83.73,
+   "rerun": 84.7,
+   "abs_diff": 0.9699999999999989
+  },
+  "ekdaa-tied-seed101": {
+   "original": 77.44,
+   "rerun": 82.06,
+   "abs_diff": 4.6200000000000045
+  },
+  "ekdaa-independent-seed101": {
+   "original": 79.82,
+   "rerun": 80.91,
+   "abs_diff": 1.0900000000000034
+  },
+  "bp-seed102": {
+   "original": 83.98,
+   "rerun": 83.74,
+   "abs_diff": 0.2400000000000091
+  },
+  "ekdaa-tied-seed102": {
+   "original": 74.11,
+   "rerun": 76.88,
+   "abs_diff": 2.769999999999996
+  },
+  "ekdaa-independent-seed102": {
+   "original": 78.82,
+   "rerun": 80.61,
+   "abs_diff": 1.7900000000000063
+  },
+  "bp-seed103": {
+   "original": 81.22,
+   "rerun": 83.22,
+   "abs_diff": 2.0
+  },
+  "ekdaa-tied-seed103": {
+   "original": 76.93,
+   "rerun": 76.7,
+   "abs_diff": 0.23000000000000398
+  },
+  "ekdaa-independent-seed103": {
+   "original": 78.53,
+   "rerun": 76.7,
+   "abs_diff": 1.8299999999999983
+  },
+  "bp-seed104": {
+   "original": 84.78,
+   "rerun": 84.48,
+   "abs_diff": 0.29999999999999716
+  },
+  "ekdaa-tied-seed104": {
+   "original": 77.73,
+   "rerun": 64.58,
+   "abs_diff": 13.150000000000006
+  },
+  "ekdaa-independent-seed104": {
+   "original": 79.94,
+   "rerun": 82.13,
+   "abs_diff": 2.1899999999999977
+  },
+  "bp-seed105": {
+   "original": 83.36,
+   "rerun": 84.99,
+   "abs_diff": 1.6299999999999955
+  },
+  "ekdaa-tied-seed105": {
+   "original": 80.53,
+   "rerun": 81.62,
+   "abs_diff": 1.0900000000000034
+  },
+  "ekdaa-independent-seed105": {
+   "original": 80.29,
+   "rerun": 80.91,
+   "abs_diff": 0.6199999999999903
+  },
+  "bp-seed106": {
+   "original": 84.2,
+   "rerun": 85.46,
+   "abs_diff": 1.259999999999991
+  },
+  "ekdaa-tied-seed106": {
+   "original": 77.51,
+   "rerun": 76.86,
+   "abs_diff": 0.6500000000000057
+  },
+  "ekdaa-independent-seed106": {
+   "original": 77.85,
+   "rerun": 80.2,
+   "abs_diff": 2.3500000000000085
+  },
+  "bp-seed107": {
+   "original": 84.16,
+   "rerun": 83.8,
+   "abs_diff": 0.35999999999999943
+  },
+  "ekdaa-tied-seed107": {
+   "original": 74.49,
+   "rerun": 79.75,
+   "abs_diff": 5.260000000000005
+  },
+  "ekdaa-independent-seed107": {
+   "original": 79.58,
+   "rerun": 79.97,
+   "abs_diff": 0.39000000000000057
+  },
+  "bp-seed108": {
+   "original": 84.81,
+   "rerun": 84.57,
+   "abs_diff": 0.2400000000000091
+  },
+  "ekdaa-tied-seed108": {
+   "original": 76.38,
+   "rerun": 75.54,
+   "abs_diff": 0.8399999999999892
+  },
+  "ekdaa-independent-seed108": {
+   "original": 81.49,
+   "rerun": 81.66,
+   "abs_diff": 0.1700000000000017
+  },
+  "bp-seed109": {
+   "original": 84.18,
+   "rerun": 84.67,
+   "abs_diff": 0.4899999999999949
+  },
+  "ekdaa-tied-seed109": {
+   "original": 78.39,
+   "rerun": 77.53,
+   "abs_diff": 0.8599999999999994
+  },
+  "ekdaa-independent-seed109": {
+   "original": 77.62,
+   "rerun": 78.31,
+   "abs_diff": 0.6899999999999977
+  },
+  "bp-seed110": {
+   "original": 84.21,
+   "rerun": 83.9,
+   "abs_diff": 0.30999999999998806
+  },
+  "ekdaa-tied-seed110": {
+   "original": 81.38,
+   "rerun": 79.09,
+   "abs_diff": 2.289999999999992
+  },
+  "ekdaa-independent-seed110": {
+   "original": 82.07,
+   "rerun": 79.98,
+   "abs_diff": 2.089999999999989
+  },
+  "bp-seed111": {
+   "original": 83.85,
+   "rerun": 84.02,
+   "abs_diff": 0.1700000000000017
+  }
+ },
+ "matched": false,
+ "differences": [
+  {
+   "run": "bp-seed100",
+   "original": 83.74,
+   "rerun": 84.28,
+   "abs_diff": 0.5400000000000063
+  },
+  {
+   "run": "ekdaa-tied-seed100",
+   "original": 76.36,
+   "rerun": 80.3,
+   "abs_diff": 3.9399999999999977
+  },
+  {
+   "run": "ekdaa-independent-seed100",
+   "original": 81.93,
+   "rerun": 81.52,
+   "abs_diff": 0.4100000000000108
+  },
+  {
+   "run": "bp-seed101",
+   "original": 83.73,
+   "rerun": 84.7,
+   "abs_diff": 0.9699999999999989
+  },
+  {
+   "run": "ekdaa-tied-seed101",
+   "original": 77.44,
+   "rerun": 82.06,
+   "abs_diff": 4.6200000000000045
+  },
+  {
+   "run": "ekdaa-independent-seed101",
+   "original": 79.82,
+   "rerun": 80.91,
+   "abs_diff": 1.0900000000000034
+  },
+  {
+   "run": "bp-seed102",
+   "original": 83.98,
+   "rerun": 83.74,
+   "abs_diff": 0.2400000000000091
+  },
+  {
+   "run": "ekdaa-tied-seed102",
+   "original": 74.11,
+   "rerun": 76.88,
+   "abs_diff": 2.769999999999996
+  },
+  {
+   "run": "ekdaa-independent-seed102",
+   "original": 78.82,
+   "rerun": 80.61,
+   "abs_diff": 1.7900000000000063
+  },
+  {
+   "run": "bp-seed103",
+   "original": 81.22,
+   "rerun": 83.22,
+   "abs_diff": 2.0
+  },
+  {
+   "run": "ekdaa-tied-seed103",
+   "original": 76.93,
+   "rerun": 76.7,
+   "abs_diff": 0.23000000000000398
+  },
+  {
+   "run": "ekdaa-independent-seed103",
+   "original": 78.53,
+   "rerun": 76.7,
+   "abs_diff": 1.8299999999999983
+  },
+  {
+   "run": "bp-seed104",
+   "original": 84.78,
+   "rerun": 84.48,
+   "abs_diff": 0.29999999999999716
+  },
+  {
+   "run": "ekdaa-tied-seed104",
+   "original": 77.73,
+   "rerun": 64.58,
+   "abs_diff": 13.150000000000006
+  },
+  {
+   "run": "ekdaa-independent-seed104",
+   "original": 79.94,
+   "rerun": 82.13,
+   "abs_diff": 2.1899999999999977
+  },
+  {
+   "run": "bp-seed105",
+   "original": 83.36,
+   "rerun": 84.99,
+   "abs_diff": 1.6299999999999955
+  },
+  {
+   "run": "ekdaa-tied-seed105",
+   "original": 80.53,
+   "rerun": 81.62,
+   "abs_diff": 1.0900000000000034
+  },
+  {
+   "run": "ekdaa-independent-seed105",
+   "original": 80.29,
+   "rerun": 80.91,
+   "abs_diff": 0.6199999999999903
+  },
+  {
+   "run": "bp-seed106",
+   "original": 84.2,
+   "rerun": 85.46,
+   "abs_diff": 1.259999999999991
+  },
+  {
+   "run": "ekdaa-tied-seed106",
+   "original": 77.51,
+   "rerun": 76.86,
+   "abs_diff": 0.6500000000000057
+  },
+  {
+   "run": "ekdaa-independent-seed106",
+   "original": 77.85,
+   "rerun": 80.2,
+   "abs_diff": 2.3500000000000085
+  },
+  {
+   "run": "bp-seed107",
+   "original": 84.16,
+   "rerun": 83.8,
+   "abs_diff": 0.35999999999999943
+  },
+  {
+   "run": "ekdaa-tied-seed107",
+   "original": 74.49,
+   "rerun": 79.75,
+   "abs_diff": 5.260000000000005
+  },
+  {
+   "run": "ekdaa-independent-seed107",
+   "original": 79.58,
+   "rerun": 79.97,
+   "abs_diff": 0.39000000000000057
+  },
+  {
+   "run": "bp-seed108",
+   "original": 84.81,
+   "rerun": 84.57,
+   "abs_diff": 0.2400000000000091
+  },
+  {
+   "run": "ekdaa-tied-seed108",
+   "original": 76.38,
+   "rerun": 75.54,
+   "abs_diff": 0.8399999999999892
+  },
+  {
+   "run": "ekdaa-independent-seed108",
+   "original": 81.49,
+   "rerun": 81.66,
+   "abs_diff": 0.1700000000000017
+  },
+  {
+   "run": "bp-seed109",
+   "original": 84.18,
+   "rerun": 84.67,
+   "abs_diff": 0.4899999999999949
+  },
+  {
+   "run": "ekdaa-tied-seed109",
+   "original": 78.39,
+   "rerun": 77.53,
+   "abs_diff": 0.8599999999999994
+  },
+  {
+   "run": "ekdaa-independent-seed109",
+   "original": 77.62,
+   "rerun": 78.31,
+   "abs_diff": 0.6899999999999977
+  },
+  {
+   "run": "bp-seed110",
+   "original": 84.21,
+   "rerun": 83.9,
+   "abs_diff": 0.30999999999998806
+  },
+  {
+   "run": "ekdaa-tied-seed110",
+   "original": 81.38,
+   "rerun": 79.09,
+   "abs_diff": 2.289999999999992
+  },
+  {
+   "run": "ekdaa-independent-seed110",
+   "original": 82.07,
+   "rerun": 79.98,
+   "abs_diff": 2.089999999999989
+  },
+  {
+   "run": "bp-seed111",
+   "original": 83.85,
+   "rerun": 84.02,
+   "abs_diff": 0.1700000000000017
+  },
+  {
+   "run": "ekdaa-tied-seed111",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "ekdaa-independent-seed111",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "bp-seed112",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "ekdaa-tied-seed112",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "ekdaa-independent-seed112",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "bp-seed113",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "ekdaa-tied-seed113",
+   "problem": "rerun output missing"
+  },
+  {
+   "run": "ekdaa-independent-seed113",
+   "problem": "rerun output missing"
+  },
+  {
+   "field": "primary verdict",
+   "original": "inconclusive",
+   "rerun": "not computed: runs missing"
+  }
+ ]
+}

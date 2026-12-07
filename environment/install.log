@@ -1,0 +1,69 @@
+Using CPython 3.11.15 interpreter at: /opt/homebrew/opt/python@3.11/bin/python3.11
+Resolved 45 packages in 1.88s
+uv lock --python /opt/homebrew/bin/python3.11  0.07s user 0.07s system 7% cpu 1.907 total
+Using CPython 3.11.15 interpreter at: /opt/homebrew/opt/python@3.11/bin/python3.11
+Creating virtual environment at: .venv
+Resolved 45 packages in 4ms
+Downloading libclang (24.6MiB)
+Downloading grpcio (12.0MiB)
+Downloading tensorboard (5.2MiB)
+Downloading tensorflow (216.5MiB)
+Downloading keras (2.3MiB)
+Downloading pillow (3.2MiB)
+Downloading tensorflow-io-gcs-filesystem (3.3MiB)
+Downloading h5py (2.9MiB)
+ Downloaded keras
+ Downloaded h5py
+ Downloaded pillow
+ Downloaded tensorflow-io-gcs-filesystem
+ Downloaded tensorboard
+ Downloaded grpcio
+ Downloaded libclang
+ Downloaded tensorflow
+Prepared 18 packages in 28.34s
+Installed 43 packages in 4.98s
+ + absl-py==2.5.1
+ + astunparse==1.6.3
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + flatbuffers==25.12.19
+ + gast==0.7.0
+ + google-pasta==0.2.0
+ + grpcio==1.86.0
+ + h5py==3.16.0
+ + idna==3.20
+ + iniconfig==2.3.1
+ + keras==3.15.1
+ + libclang==18.1.1
+ + markdown==3.11.4
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + ml-dtypes==0.3.2
+ + namex==0.1.0
+ + numpy==1.26.4
+ + opt-einsum==3.4.0
+ + optree==0.20.0
+ + packaging==26.4
+ + pillow==10.4.0
+ + pluggy==1.7.0
+ + protobuf==4.25.9
+ + pygments==2.21.0
+ + pytest==8.3.3
+ + requests==2.34.2
+ + rich==15.0.0
+ + scipy==1.13.1
+ + setuptools==84.2.1
+ + six==1.17.0
+ + tensorboard==2.16.2
+ + tensorboard-data-server==0.7.2
+ + tensorflow==2.16.2
+ + tensorflow-io-gcs-filesystem==0.37.1
+ + termcolor==3.3.0
+ + typing-extensions==4.16.0
+ + urllib3==2.8.0
+ + werkzeug==3.1.9
+ + wheel==0.48.0
+ + wrapt==2.5.2
+uv sync --python /opt/homebrew/bin/python3.11  3.18s user 3.72s system 20% cpu 33.444 total
+exit=0

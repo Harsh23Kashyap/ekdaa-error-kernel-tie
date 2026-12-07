@@ -1,0 +1,319 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The released EKDAA code sets each error kernel E to the transpose of the forward weights W at build, while Section 4.1 of the paper describes E as Glorot-random.",
+   "display_values": [
+    "4.1"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Over 14 seeds, tied E minus independent E test accuracy averaged -2.12 points (sd 2.52), 95% interval [-3.58, -0.67]: inconclusive under the sealed protocol.",
+   "display_values": [
+    "14",
+    "-2.12",
+    "2.52",
+    "-3.58",
+    "-0.67"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The interval crosses the -1.0-point margin bound and its half-width of 1.45 points misses the 0.6-point precision floor.",
+   "display_values": [
+    "-1.0",
+    "1.45",
+    "0.6"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Independent E scored higher on 10 of 14 seeds.",
+   "display_values": [
+    "10",
+    "14"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Mean test accuracy over 14 seeds: BP 83.75, EKDAA tied E 77.77, EKDAA independent E 79.89.",
+   "display_values": [
+    "14",
+    "83.75",
+    "77.77",
+    "79.89"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "BP minus tied E: 5.98 points [4.46, 7.50]; BP minus independent E: 3.86 points [2.96, 4.76].",
+   "display_values": [
+    "5.98",
+    "4.46",
+    "7.50",
+    "3.86",
+    "2.96",
+    "4.76"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Final mean cosine between E and W transpose on the 4 lower weighted layers: 0.938 tied, 0.006 independent (thresholds above 0.8 and below 0.2).",
+   "display_values": [
+    "4",
+    "0.938",
+    "0.006",
+    "0.8",
+    "0.2"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The paper reports Fashion-MNIST test accuracy of 90.01 +/- 0.11 for EKDAA and 89.97 +/- 0.14 for BP over 10 trials.",
+   "display_values": [
+    "90.01",
+    "0.11",
+    "89.97",
+    "0.14",
+    "10"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Our setup differs from the paper: 10,000 training images instead of 60,000, 5 epochs instead of 50, dropout 0 instead of 0.1 and 0.3, TensorFlow 2.15.1 on CPU.",
+   "display_values": [
+    "10,000",
+    "60,000",
+    "5",
+    "50",
+    "0",
+    "0.1",
+    "0.3",
+    "2.15.1"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The development baseline was outside tolerance: BP 85.11, tied EKDAA 80.78 over 3 seeds, a 4.33-point gap against a 1.0-point band.",
+   "display_values": [
+    "85.11",
+    "80.78",
+    "3",
+    "4.33",
+    "1.0"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The clean rerun did not match: it stopped after 34 of 42 runs, and all 34 differ from the sealed run by more than 0.1 points (largest 13.15).",
+   "display_values": [
+    "34",
+    "42",
+    "0.1",
+    "13.15"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 100,
+   "bp": 83.74,
+   "tied": 76.36,
+   "independent": 81.93,
+   "tied_minus_independent": -5.57,
+   "cos_tied": 0.937,
+   "cos_independent": -0.002,
+   "run_sha256": {
+    "bp": "7831c6d53b01780613c458c117897f94af11739733ec3587ba2c7d56f6ab795c",
+    "ekdaa-tied": "2e37bdcf88681ae9f447a277c8dcc539559152fbbf2e250a2a04fd52476f5b69",
+    "ekdaa-independent": "b0065a77e701ba87fa1eebb95b645c8099ae981f6dd90b686eec8cf429b357e2"
+   }
+  },
+  {
+   "seed": 101,
+   "bp": 83.73,
+   "tied": 77.44,
+   "independent": 79.82,
+   "tied_minus_independent": -2.38,
+   "cos_tied": 0.938,
+   "cos_independent": 0.008,
+   "run_sha256": {
+    "bp": "d414ca0028ac5243789ded43613181c59989e5f9239b89738a5bc353802dc151",
+    "ekdaa-tied": "4ade601fafff51cde21116ed459976d93235f27b9860882afdee10db2c32d905",
+    "ekdaa-independent": "18749880c73b0e3f19d99233201a1f1048b221fdfc18ffbbb88bac742f9a70fa"
+   }
+  },
+  {
+   "seed": 102,
+   "bp": 83.98,
+   "tied": 74.11,
+   "independent": 78.82,
+   "tied_minus_independent": -4.71,
+   "cos_tied": 0.936,
+   "cos_independent": 0.013,
+   "run_sha256": {
+    "bp": "db936878d630524f2e9982254121bc514b8bcb141e0af6839b999fae5272cc13",
+    "ekdaa-tied": "0c147549c2f41ffa35e235e054579aa62360c5c5c6624ea1bb3b58289272e2cf",
+    "ekdaa-independent": "98a512c19f469e6b68cd4fa2a2d0cc3c86a42e408e170afb085b5e045ea30fe2"
+   }
+  },
+  {
+   "seed": 103,
+   "bp": 81.22,
+   "tied": 76.93,
+   "independent": 78.53,
+   "tied_minus_independent": -1.6,
+   "cos_tied": 0.942,
+   "cos_independent": -0.019,
+   "run_sha256": {
+    "bp": "49ec3708a0440f3bc0b2c195df2102dac669aefc7033ec162f229821237629a9",
+    "ekdaa-tied": "7766ac7aba86e5dc126ba5b520b5c827e711525aa18f0437a6e7ed52a22a610d",
+    "ekdaa-independent": "649601611a19097213f3507462c6a4ef1c17e6f72f2cfebc88770b8f84b14c21"
+   }
+  },
+  {
+   "seed": 104,
+   "bp": 84.78,
+   "tied": 77.73,
+   "independent": 79.94,
+   "tied_minus_independent": -2.21,
+   "cos_tied": 0.935,
+   "cos_independent": 0.02,
+   "run_sha256": {
+    "bp": "aed8bfec8524dd189615de8b75aa4acee780c2dfd3586610641b47b570ee87c6",
+    "ekdaa-tied": "622073b913bc4a5f672a88e794a223c2160a605a9586c3c49c5e857686eaf3ba",
+    "ekdaa-independent": "5776c2332109d79b3ab0fef20ea32f1c8097465380753864fc04feac17a80af9"
+   }
+  },
+  {
+   "seed": 105,
+   "bp": 83.36,
+   "tied": 80.53,
+   "independent": 80.29,
+   "tied_minus_independent": 0.24,
+   "cos_tied": 0.93,
+   "cos_independent": -0.013,
+   "run_sha256": {
+    "bp": "2cfb105deed5ac4e4f1795986c7ac5724d3f676af792345f5bae17b239600ad9",
+    "ekdaa-tied": "ca7aeb95b981b458596f3e47589fa37ac712f2eeb2e2e101b2bf9aa21ca5e7be",
+    "ekdaa-independent": "7161a5781d3c315379fbdd4c77433dc15b3811a0a6b5c61cb25c49b0f61b4866"
+   }
+  },
+  {
+   "seed": 106,
+   "bp": 84.2,
+   "tied": 77.51,
+   "independent": 77.85,
+   "tied_minus_independent": -0.34,
+   "cos_tied": 0.947,
+   "cos_independent": 0.032,
+   "run_sha256": {
+    "bp": "a474ec6ee5d0cedee13ffb8150313b0a15f222463ecbf3e35059753f70474a7d",
+    "ekdaa-tied": "8f725c00f00d86ddb30ac05e6d1dc727470c9736d277ad709f671a07bf82e8c0",
+    "ekdaa-independent": "288c57faa69a77a600304746061746402755c8cd67b7f72699bbb0259eef2be2"
+   }
+  },
+  {
+   "seed": 107,
+   "bp": 84.16,
+   "tied": 74.49,
+   "independent": 79.58,
+   "tied_minus_independent": -5.09,
+   "cos_tied": 0.942,
+   "cos_independent": -0.01,
+   "run_sha256": {
+    "bp": "caa8a2aba9d94275521a081face57c329b1c221bb09ee5fb0ecde74ac44bb5d7",
+    "ekdaa-tied": "5df25d38f36f0159e453c212c51ee906e087556f55053786ac09e5d0e45d8cb1",
+    "ekdaa-independent": "a1df8d5873dced99e3dc473042730d3f7eab09f29a1e65d0f8d8c33ee0487105"
+   }
+  },
+  {
+   "seed": 108,
+   "bp": 84.81,
+   "tied": 76.38,
+   "independent": 81.49,
+   "tied_minus_independent": -5.11,
+   "cos_tied": 0.943,
+   "cos_independent": 0.0,
+   "run_sha256": {
+    "bp": "1af97cd25d266976a6eb047a7ae4b95f47745ea8f2fe0cb0ce8c1b842547d808",
+    "ekdaa-tied": "4c464798f99ca3c06b0da51c31a9945f3de36dfc70ad90652fdacd5aa0f9befa",
+    "ekdaa-independent": "8b37d2cbc0d813a84f19f9b1b8ca805b340b4a751a6ed4c8b4398570896af6a2"
+   }
+  },
+  {
+   "seed": 109,
+   "bp": 84.18,
+   "tied": 78.39,
+   "independent": 77.62,
+   "tied_minus_independent": 0.77,
+   "cos_tied": 0.936,
+   "cos_independent": 0.025,
+   "run_sha256": {
+    "bp": "5ecf048334e190b8a25931193dc21adddc4a413c9a295c3df47c11955c9fcd05",
+    "ekdaa-tied": "6f18228c6136858a43a1a4381a01e0a7b83258cc600c6eeb3e835f435b3c4c1e",
+    "ekdaa-independent": "929cc936b75faf7ea9d47a091c1eb58110a71fff5ad0c9f99d44d8515b409a5d"
+   }
+  },
+  {
+   "seed": 110,
+   "bp": 84.21,
+   "tied": 81.38,
+   "independent": 82.07,
+   "tied_minus_independent": -0.69,
+   "cos_tied": 0.942,
+   "cos_independent": 0.022,
+   "run_sha256": {
+    "bp": "6a73dc4a198d5801e2ac73e2730e97f615c67ac1a5a937828721c5dd7d85bdf0",
+    "ekdaa-tied": "3dbf1899979b41a37578c1155828e1b308f91616d09cd0778d2024402584c823",
+    "ekdaa-independent": "cf4c123fd0cf89616a03aed1714fce8b18e21ec480f82c954ca18db260c936da"
+   }
+  },
+  {
+   "seed": 111,
+   "bp": 83.85,
+   "tied": 76.15,
+   "independent": 80.97,
+   "tied_minus_independent": -4.82,
+   "cos_tied": 0.933,
+   "cos_independent": 0.019,
+   "run_sha256": {
+    "bp": "953d15c7779212fd6239b309d1586cef4234ffceea25fc53d2e1bc9488394256",
+    "ekdaa-tied": "8255a30208631ccfb68205b913814a566bc2c0ffd4c56ad48670e0ca08587adf",
+    "ekdaa-independent": "b1dad72c549944deefdc4e5dec804ba42c69a554f331e6a588cb77d9a34a221b"
+   }
+  },
+  {
+   "seed": 112,
+   "bp": 82.86,
+   "tied": 81.05,
+   "independent": 80.92,
+   "tied_minus_independent": 0.13,
+   "cos_tied": 0.934,
+   "cos_independent": -0.005,
+   "run_sha256": {
+    "bp": "8cd2874f43ee780c36c8061b64c6ee1df20e201a138f60752c15e135521f55e7",
+    "ekdaa-tied": "6fb25acd9e488e79da5ce1df36597abed5df6e0de39f58068cd1c543c30ced9b",
+    "ekdaa-independent": "9df333b9f5ab983d91afa20cf9d5a97802224e090b702fd5e94c0aed7bd4e84d"
+   }
+  },
+  {
+   "seed": 113,
+   "bp": 83.43,
+   "tied": 80.33,
+   "independent": 78.68,
+   "tied_minus_independent": 1.65,
+   "cos_tied": 0.941,
+   "cos_independent": -0.009,
+   "run_sha256": {
+    "bp": "f2d13bd125ec214e31f676b0d01112f93d6b13231a6ef7e8faffb2b435e53d12",
+    "ekdaa-tied": "72d9f248817987c2024692b11c73a66a490e2e1139e054f64d17a22c7ed3ecd6",
+    "ekdaa-independent": "593b290c8ee11059bc0c77b06e7fc1ee9d407fd1a4049801623200a3f3083595"
+   }
+  }
+ ],
+ "data_sha256": "6ef6188f4fb574fc3ed008bfef1425b99fccc524b0779e6fb496529cbda0e3e4"
+}

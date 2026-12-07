@@ -1,0 +1,8 @@
+Model validation to be implemented...
+{"epoch": 1, "seconds": 7.9, "eval_acc": 77.78999999999996}
+{"epoch": 2, "seconds": 13.3, "eval_acc": 80.18000000000004}
+{"epoch": 3, "seconds": 18.8, "eval_acc": 81.97}
+{"epoch": 4, "seconds": 24.3, "eval_acc": 82.05999999999999}
+{"epoch": 5, "seconds": 30.6, "eval_acc": 83.74000000000007}
+
+--- stderr ---
